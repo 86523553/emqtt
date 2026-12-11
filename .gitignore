@@ -1,0 +1,6 @@
+/obj-*/
+__pycache__/
+*.local
+.env
+mqtt-ui-*-test.txt
+/备份-*/
